@@ -1,0 +1,5 @@
+.workbuddy/
+_*.js
+_*.png
+Thumbs.db
+.DS_Store
